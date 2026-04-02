@@ -1,0 +1,8 @@
+Number,Pokemon,Type 1,Type 2,HP,Attack,Defense,Speed,PNG,Description
+1,Bulbasaur,Grass,Poison,45,49,49,45,Bulbasaur.png,A strange seed was planted on its back at birth. The plant sprouts and grows with this Pokemon.
+2,Ivysaur,Grass,Poison,60,62,63,60,Ivysaur.png,Often seen swimming elegantly by lake shores. It is often mistaken for the Japanese monster Kappa.
+3,Venusaur,Grass,Poison,80,82,83,80,Venusaur.png,Because it stores several kinds of toxic gases in its body it is prone to exploding without warning.
+4,Charmander,Fire,,39,52,43,65,Charmander.png,Obviously prefers hot places. When it rains steam is said to spout from the tip of its tail.
+5,Charmeleon,Fire,,58,64,58,80,Charmeleon.png,When it swings its burning tail it elevates the temperature to unbearably high levels.
+6,Charizard,Fire,Flying,78,84,78,100,Charizard.png,Spits fire that is hot enough to melt boulders. Known to cause forest fires unintentionally.
+7,Squirtle,Water,,44,48,65,43,Squirtle.png,After birth its back swells and hardens into a shell. Powerfully sprays foam from its mouth.
